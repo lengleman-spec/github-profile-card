@@ -1,8 +1,10 @@
 * {
   margin: 0;
   padding: 0;
-  background-color: #000;
+  box-sizing: border-box;
+
   color: #c9d1d9;
+  font-family: var(--font-main);
 }
 
 :root {
@@ -18,4 +20,28 @@
   --btn-bg-hover: #30363d;
   --btn-border: #373b43;
   --btn-border-hover: #8c949e;
+}
+
+body {
+  background-color: #000;
+}
+
+p {
+  margin-top: 1rem;
+}
+
+.profile-container {
+  width: 400px;
+  margin: 2rem auto;
+  border: 2px solid red;
+}
+
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-details {
+  margin-top: 2rem;
 }
