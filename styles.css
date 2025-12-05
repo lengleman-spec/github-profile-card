@@ -27,13 +27,17 @@ body {
 }
 
 img {
+  border: 2px solid var(--profile-img-border);
   border-radius: 50%;
+  margin: 2rem 2rem 0 2rem;
 }
 
 .profile-container {
   width: 400px;
   margin: 2rem auto;
   border: 2px solid red;
+  background-color: var(--profile-bg);
+  color: var(--profile-color);
 }
 
 .profile-content {
